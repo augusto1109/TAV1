@@ -244,29 +244,6 @@ Spritesheet sugerida em grid `32x48` px:
 * `dash`: 2 frames (12 FPS) — corpo inclinado com brilho ciano.
 * `hurt`: 2 frames (10 FPS) — recuo com faíscas.
 
----
-
-## 7. Roteiro de Desenvolvimento (Sprints para o Argon)
-
-### Sprint 1: Fundação e Movimentação (*Vertical Slice Técnico*)
-* [ ] Inicializar projeto Vite + TypeScript + Phaser 3.
-* [ ] Configurar `gameConfig.ts` (`960x540`, `pixelArt: true`, Arcade Physics).
-* [ ] Implementar `Player.ts` com sprites placeholder (retângulos coloridos/shapes), movimentação básica, pulo variável, Coyote Time e Jump Buffering.
-* [ ] Criar mapa de teste simples no Tiled com camadas `ground` e `slippery` e validar colisão e atrito reduzido.
-* **Critério de Aceite:** Arbo-01 se move, pula com responsividade e desliza nos troncos em um mapa carregado via JSON do Tiled.
-
-### Sprint 2: Parser de Mapas e Entidades Interativas
-* [ ] Implementar `EventBus.ts` e `LevelLoader.ts` lendo a camada `objects` do Tiled.
-* [ ] Implementar `Collectible.ts` (Chips), `InteractivePanel.ts` (tecla `E`), `MovingPlatform.ts` e `CoreNode.ts`.
-* [ ] Implementar `LaserHazard.ts`, espinhos, `KillZone`, `Checkpoint.ts` e sistema de HP/Respawn.
-* **Critério de Aceite:** É possível jogar do `PlayerSpawn` até o `CoreNode`, ativando plataformas via painel, coletando chips e morrendo/renascendo corretamente.
-
-### Sprint 3: Cenas, HUD e Level Design Completo
-* [ ] Criar `UIScene.ts` conectada ao `EventBus`, `MenuScene.ts`, `PauseScene.ts` e `EndScene.ts`.
-* [ ] Implementar `SaveManager.ts` para desbloqueio de fases.
-* [ ] Construir as 3 fases completas no Tiled (`level_01.json`, `level_02.json`, `level_03.json`).
-* **Critério de Aceite:** Ciclo completo de jogo (Menu $\rightarrow$ 3 Fases $\rightarrow$ Tela Final) funcionando sem erros no console.
-
 ### Sprint 4: Arte, Áudio e Polimento (*Juice*)
 * [ ] Substituir placeholders por spritesheets definitivos, tilesets de madeira/neon e fundos com parallax.
 * [ ] Integrar `AudioManager.ts` com BGM e efeitos sonoros.
