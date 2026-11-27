@@ -243,9 +243,3 @@ Spritesheet sugerida em grid `32x48` px:
 * `fall`: 2 frames (8 FPS) — queda com braços erguidos.
 * `dash`: 2 frames (12 FPS) — corpo inclinado com brilho ciano.
 * `hurt`: 2 frames (10 FPS) — recuo com faíscas.
-
-### Sprint 4: Arte, Áudio e Polimento (*Juice*)
-* [ ] Substituir placeholders por spritesheets definitivos, tilesets de madeira/neon e fundos com parallax.
-* [ ] Integrar `AudioManager.ts` com BGM e efeitos sonoros.
-* [ ] Adicionar partículas, *screen shake*, transições de fade e revisão final de balanceamento/bugs.
-* **Critério de Aceite:** Build de produção (`npm run build`) gerada sem warnings críticos e testada em navegador desktop.
