@@ -33,4 +33,3 @@ Em um ecossistema pós-industrial onde flora antiga e circuitos quânticos se fu
 
 ## Documentação do Projeto
 - [Game Design Document (GDD)](./gdd_tecWood.md)
-- [Roteiro de Apresentação Acadêmica & Arquitetura do Código (.ts)](./roteiro_apresentacao_tecWood.md)
