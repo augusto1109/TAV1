@@ -44,7 +44,7 @@ Para garantir estética nítida e boa legibilidade em navegadores desktop:
 | Mover Direita | `D` | `Seta Direita` | Aceleração horizontal positiva |
 | Pular | `Espaço` | `W` / `Seta Cima` | Pulo variável (segurar = pula mais alto) |
 | Interagir | `E` | `Enter` | Ativa painéis/sensores quando dentro da área |
-| Dash Quântico *(Desbloqueável ou Padrão)* | `Shift` | `K` | Impulso rápido horizontal com cooldown |
+| Dash Quântico | `Q` | `K` | Impulso rápido horizontal com cooldown |
 | Pausar | `Esc` | `P` | Alterna `PauseScene` |
 | Reiniciar Fase | `R` | — | Reinicia do início da fase atual |
 
