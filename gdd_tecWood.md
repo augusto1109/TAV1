@@ -4,8 +4,7 @@
 **Gênero:** Plataforma 2D / Ação-Puzzle  
 **Plataforma Target:** Web Browser (Desktop — Chrome, Firefox, Edge)  
 **Stack:** Phaser 3 (Arcade Physics) + TypeScript + Vite  
-**Editor de Mapas:** Tiled Map Editor (Exportação `.json`)  
-**Objetivo do Documento:** Especificação técnica e funcional completa para desenvolvimento direto pelo time/Argon.
+**Editor de Mapas:** Tiled Map Editor (Exportação `.json`)
 
 ---
 
@@ -86,7 +85,6 @@ O comportamento e as animações do `Player.ts` devem ser regidos por uma máqui
 * **Dano Comum (`-1 HP`):** Espinhos de metal, lasers intermitentes, contato com drones/serras.
 * **Dano Letal (Morte Instantânea / Respawn):** Cair fora dos limites inferiores do mapa (*pitfall*) ou em poços de lixo cibernético.
 * **Checkpoints (Totens de Fibra):** Ao encostar, o totem muda de apagado para verde neon, salva a coordenada `(x, y)` de respawn e restaura `1 HP` (se não estiver cheio).
-* **Ao morrer com vidas restantes / Ao zerar HP:** Se zerar HP, recarrega do último checkpoint (ou reinicia a fase na `GameOverScene` se optar por sistema clássico sem vidas infinitas — **Recomendação para protótipo acadêmico:** Respawn infinito no último checkpoint com HP restaurado, mantendo o contador de mortes para pontuação final).
 
 ---
 
